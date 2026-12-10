@@ -1,0 +1,40 @@
+{
+  "name": "Amazon Retail Analytics",
+  "dataColors": [
+    "#FF9900",
+    "#237E91",
+    "#5277B1",
+    "#65B8A6",
+    "#D97757",
+    "#8D83C9",
+    "#E6B858"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#172C42",
+  "tableAccent": "#FF9900",
+  "good": "#238A76",
+  "bad": "#C65148",
+  "neutral": "#D9A243",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#172C42",
+      "fontSize": 13
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "color": "#668098",
+      "fontSize": 10
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#172C42",
+      "fontSize": 28
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "color": "#172C42",
+      "fontSize": 12
+    }
+  }
+}
