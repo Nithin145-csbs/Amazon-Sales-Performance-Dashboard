@@ -3,9 +3,9 @@
 **Fictional sample data. Not affiliated with Amazon.**
 
 ## Open in Power BI Desktop (Windows)
-1. Extract the entire ZIP. Do not move the report and semantic model folders away from the PBIP file.
+1. Clone this repository or extract the entire GitHub ZIP. Keep the report and semantic model folders beside the PBIP file.
 2. Open `Amazon Sales.pbip` with a recent Power BI Desktop. If needed, enable Power BI Project / enhanced report format in File > Options and settings > Options > Preview features and restart.
-3. Select Home > Refresh to load the embedded sample orders into the model. No external CSV connection is required.
+3. Select Home > Refresh to load the embedded sample orders into the model. On a fresh copy, the visuals can be blank until this first refresh. No external CSV connection is required.
 4. Use the six report tabs and filters (Year, Region, Category). Click chart marks to cross-filter. Use File > Save As to save a `.pbix` if desired.
 
 ## Report pages
@@ -22,4 +22,4 @@
 Sample CSV is included for inspection and portfolio reproducibility; model data is embedded. Header artwork consists of original retail-themed illustrations, not product photographs.
 
 ## Validation
-Generated PBIP/PBIR and TMSL files were checked for JSON syntax, page/visual references and embedded-data integrity. Power BI Desktop is not available in the generation environment, so opening and rendering the project in Desktop has not been tested. The preview is a design approximation, not a screenshot of Power BI.
+Generated PBIP/PBIR and TMSL files were checked for JSON syntax, page/visual references and embedded-data integrity. A fresh GitHub checkout was opened in Power BI Desktop for Windows. Home > Refresh populated the Executive Overview; selecting 2024 changed the cards and charts, and clearing the filter restored the baseline (29.5% profit margin). The preview is a design approximation, not a screenshot of Power BI.
